@@ -71,7 +71,7 @@ O reconhecimento confirmou a disponibilidade dos serviços necessários para os 
 
 Evidência
 
-evidencias/01-reconhecimento-nmap.png
+Evidencias/01-reconhecimento-nmap.png
 
 7. Preparação das listas de teste
 
@@ -126,7 +126,7 @@ Durante a execução, a ferramenta encontrou uma combinação válida de usuári
 
 O resultado foi registrado no arquivo resultado-ftp.txt
 
-A captura de tela da execução está disponível em evidencias/05-resultado-bruteforce-ftp.png.
+A captura de tela da execução está disponível em Evidencias/05-resultado-bruteforce-ftp.png.
 
 12. Análise do formulário DVWA
 
@@ -152,7 +152,7 @@ O resultado identificou uma credencial válida: msfadmin. O acesso ao compartilh
 
 O teste demonstrou como a reutilização de senhas pode permitir acesso a serviços SMB mesmo quando sao utilizados diferentes nomes de usuário.
 
-Evidência: evidencias/07-resultado-password-spraying-smb.png
+Evidência: Evidencias/07-resultado-password-spraying-smb.png
 
 14. Conclusão
 
